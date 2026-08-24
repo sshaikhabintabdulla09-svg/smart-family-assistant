@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Family Assistant</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2e;--panel2:#10243b;--text:#eef5ff;--muted:#9fb1c8;--accent:#62d7ff;--accent2:#9b8cff;--good:#54e39a;--warn:#ffd166;--line:#1e3550}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0%,#17355a 0,#07111f 42%,#050b14 100%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:28px}.nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:70px}.brand{font-weight:800;letter-spacing:-.03em;font-size:20px}.pill{border:1px solid var(--line);padding:8px 12px;border-radius:999px;color:var(--muted);font-size:13px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(44px,6vw,76px);line-height:.98;letter-spacing:-.06em;margin:14px 0 22px}.hero p{font-size:18px;line-height:1.65;color:var(--muted);max-width:700px}.buttons{display:flex;gap:12px;margin-top:28px}.btn{display:inline-block;padding:13px 18px;border-radius:12px;text-decoration:none;font-weight:700}.primary{background:linear-gradient(135deg,var(--accent),#8bb8ff);color:#06101b}.secondary{border:1px solid var(--line);color:var(--text)}
+.console{background:linear-gradient(180deg,#10243a,#091525);border:1px solid #27435f;border-radius:24px;padding:18px;box-shadow:0 25px 80px #0008}.top{display:flex;gap:7px;margin-bottom:18px}.dot{width:8px;height:8px;border-radius:50%;background:#47627e}.status{display:flex;justify-content:space-between;padding:12px;border:1px solid var(--line);border-radius:14px;margin:9px 0}.status span:last-child{color:var(--good);font-weight:700}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:70px 0 90px}.card{background:#0b1829aa;border:1px solid var(--line);border-radius:18px;padding:20px}.num{color:var(--accent);font-weight:800}.card h3{margin:8px 0}.card p{color:var(--muted);line-height:1.55;font-size:14px}.section{margin:90px 0}.section h2{font-size:38px;letter-spacing:-.04em;margin-bottom:10px}.section>p{color:var(--muted);max-width:700px;line-height:1.6}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:22px;background:linear-gradient(180deg,#0e2035,#091523);border:1px solid var(--line);border-radius:18px}.feature b{font-size:17px}.feature p{color:var(--muted);line-height:1.55}.footer{padding:40px 0;color:var(--muted);border-top:1px solid var(--line);font-size:13px}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.flow,.features{grid-template-columns:1fr 1fr}.nav{margin-bottom:35px}}
+@media(max-width:560px){.wrap{padding:18px}.flow,.features{grid-template-columns:1fr}.hero h1{font-size:50px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="nav"><div class="brand">🧭 SMART FAMILY ASSISTANT</div><div class="pill">Reliability-first AI planner</div></nav>
+<section class="hero">
+<div>
+<div class="eyebrow">The family AI challenge</div>
+<h1>Plan smarter.<br>Verify everything.</h1>
+<p>A research-first family planning agent that asks before it assumes, verifies before it claims, calculates before it recommends, and pauses before it acts.</p>
+<div class="buttons"><a class="btn primary" href="#demo">Launch the assistant</a><a class="btn secondary" href="#architecture">See how it works</a></div>
+</div>
+<div class="console" id="demo"><div class="top"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+<div class="status"><span>Clarification Gate</span><span>● READY</span></div>
+<div class="status"><span>Live Research</span><span>● READY</span></div>
+<div class="status"><span>Source Verification</span><span>● READY</span></div>
+<div class="status"><span>Budget Engine</span><span>● READY</span></div>
+<div class="status"><span>Human Approval</span><span>● REQUIRED</span></div>
+</div>
+</section>
+
+<section class="flow" id="architecture">
+<div class="card"><div class="num">01</div><h3>Understand</h3><p>Extracts goals, constraints, preferences and missing information.</p></div>
+<div class="card"><div class="num">02</div><h3>Research</h3><p>Finds current evidence for prices, hours, locations and other changing facts.</p></div>
+<div class="card"><div class="num">03</div><h3>Verify</h3><p>Tracks sources, conflicts and uncertainty instead of inventing confidence.</p></div>
+<div class="card"><div class="num">04</div><h3>Plan</h3><p>Builds the schedule, budget, alternatives and human approval checkpoint.</p></div>
+</section>
+
+<section class="section">
+<div class="eyebrow">Built for the judges</div><h2>Not a chatbot. A decision system.</h2>
+<p>The architecture is designed around the scoring rubric: research quality, planning, tool use, budget accuracy, failure handling, privacy and explainability.</p>
+<div class="features">
+<div class="feature"><b>🔎 Evidence Ledger</b><p>Changing claims are tied to sources so judges can inspect where the answer came from.</p></div>
+<div class="feature"><b>💰 Constraint Engine</b><p>Budget and other hard constraints are treated as system checks, not suggestions.</p></div>
+<div class="feature"><b>🧪 Failure Mode</b><p>When evidence is missing or contradictory, the system says so and asks for intervention.</p></div>
+<div class="feature"><b>🧠 Family Memory</b><p>Useful preferences can persist across planning sessions without exposing private information.</p></div>
+<div class="feature"><b>🧾 Decision Trace</b><p>Audit events make the system's tool use and decisions demonstrable during judging.</p></div>
+<div class="feature"><b>🔐 Approval Gate</b><p>No autonomous booking, purchasing or other consequential external action.</p></div>
+</div>
+</section>
+
+<section class="section">
+<div class="eyebrow">The winning demo</div><h2>Make the surprise test the highlight.</h2>
+<p>Start with the official family scenario. Let the system ask questions. Show the research and evidence. Then change the budget, close a venue, add a child, or introduce conflicting information. The strongest moment is not a perfect answer—it is the system refusing to bluff.</p>
+</section>
+
+<div class="footer">Smart Family Assistant • Competition prototype • Built for transparent, evidence-backed family planning</div>
+</div>
+</body>
+</html>
